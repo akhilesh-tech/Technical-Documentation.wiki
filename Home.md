@@ -14,6 +14,8 @@ Currently, they are managing all the payments from SPAN credit card under the **
 ## Definitions, Acronyms and Abbreviations
 S. N. | Term/Acronym/Abbreviation | Description
 --- | --- | ---
+S.N. | SPAN | Please refer http://www.sama.gov.sa/en-US/PaymentSystem/Pages/SPAN.aspx
+--- | --- | ---
 ## Assumptions & Dependencies
 NA
 # Suggested Solution
