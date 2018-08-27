@@ -30,9 +30,13 @@ Add a new value SPAN in the Pay Type* dropdown. See Figure 1
 ![Figure1](https://github.com/akhilesh-tech/Technical-Documentation/blob/master/SPAN.jpg)
 2. Show SPAN as an option in the Type dropdown for the credit card payments.
 * **FrontDesk >> Reservation >> Payments >> ACCOUNT STATEMENT**. See Figure 2
+![Figure2](https://github.com/akhilesh-tech/Technical-Documentation/blob/master/SPAN1.jpg)
 * **POS Console >> Payments**. See Figure 3
+![Figure3](https://github.com/akhilesh-tech/Technical-Documentation/blob/master/SPAN2.jpg)
 * **Accounts Console >> Registered Corporate**.
 Search registered corporate within the date range. In searched results, click Ledger under the column Action. See Figure 4
+Figure 4
+![Figure4](https://github.com/akhilesh-tech/Technical-Documentation/blob/master/SPAN3.jpg)
 **Note:** Above screens have been shown just for the example, there could be more screens where Hotelogix accepts the payment through credit card. SPAN pay type should be available on every Payment screen wherever credit card payments are acceptable e.g. CRO (Central Reservation Office).
 # Requested By
 Client Name: Aljoud Hotel, Saudi Arab
