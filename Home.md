@@ -26,17 +26,17 @@ NA
 # Proposed Design
 Following points will give a better understanding of the required enhancement:
 1. **Admin Console >> GENERAL >> PAY TYPES >> Add/Edit Pay Type**
-Add a new value SPAN in the Pay Type* dropdown. (See Figure 1) a\
-![Figure1](https://github.com/akhilesh-tech/Technical-Documentation/blob/master/SPAN.jpg) a\
+Add a new value SPAN in the Pay Type* dropdown. (See Figure 1) <br><br>
+![Figure1](https://github.com/akhilesh-tech/Technical-Documentation/blob/master/SPAN.jpg) <br><br>
 2. Show SPAN as an option in the Type dropdown for the credit card payments.
-* **FrontDesk >> Reservation >> Payments >> ACCOUNT STATEMENT**. (See Figure 2)a\
-![Figure2](https://github.com/akhilesh-tech/Technical-Documentation/blob/master/SPAN1.jpg)a\
-* **POS Console >> Payments**. (See Figure 3)a\
-![Figure3](https://github.com/akhilesh-tech/Technical-Documentation/blob/master/SPAN2.jpg)a\
+* **FrontDesk >> Reservation >> Payments >> ACCOUNT STATEMENT**. (See Figure 2) <br><br>
+![Figure2](https://github.com/akhilesh-tech/Technical-Documentation/blob/master/SPAN1.jpg) <br><br>
+* **POS Console >> Payments**. (See Figure 3) <br><br>
+![Figure3](https://github.com/akhilesh-tech/Technical-Documentation/blob/master/SPAN2.jpg) <br><br>
 * **Accounts Console >> Registered Corporate**.
-Search registered corporate within the date range. In searched results, click Ledger under the column Action. (See Figure 4)a\
+Search registered corporate within the date range. In searched results, click Ledger under the column Action. (See Figure 4) <br><br>
 Figure 4
-![Figure4](https://github.com/akhilesh-tech/Technical-Documentation/blob/master/SPAN3.jpg)a\
+![Figure4](https://github.com/akhilesh-tech/Technical-Documentation/blob/master/SPAN3.jpg) <br><br>
 **Note:** Above screens have been shown just for the example, there could be more screens where Hotelogix accepts the payment through credit card. SPAN pay type should be available on every Payment screen wherever credit card payments are acceptable e.g. CRO (Central Reservation Office).
 # Requested By
 Client Name: Aljoud Hotel, Saudi Arab
