@@ -12,7 +12,8 @@ Currently, they are managing all the payments from SPAN credit card under the **
 **Client (Hotels)**
 
 ## Definitions, Acronyms and Abbreviations
-
+Markdown | Less | Pretty
+--- | --- | ---
 ## Assumptions & Dependencies
 NA
 # Suggested Solution
