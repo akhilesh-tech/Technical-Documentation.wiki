@@ -27,7 +27,7 @@ NA
 Following points will give a better understanding of the required enhancement:
 1. **Admin Console >> GENERAL >> PAY TYPES >> Add/Edit Pay Type**
 Add a new value SPAN in the Pay Type* dropdown. See Figure 1
-![Figure1](Figure 1)
+
 2. Show SPAN as an option in the Type dropdown for the credit card payments.
 * **FrontDesk >> Reservation >> Payments >> ACCOUNT STATEMENT**. See Figure 2
 * **POS Console >> Payments**. See Figure 3
