@@ -8,7 +8,6 @@ Currently, they are managing all the payments from SPAN credit card under the **
 1. This addition will help clients to accept the SPAN credit card payments under the Credit Card option.
 2. All the settlement of the SPAN credit card payments will be captured under the Credit Card payments.
 
-
 ## Intended Audience
 **Client (Hotels)**
 
@@ -25,5 +24,16 @@ NA
    **Accounts Console >> Registered Corporate**
 
 # Proposed Design
+Following points will give a better understanding of the required enhancement:
+1.	Admin Console >> GENERAL >> PAY TYPES >> Add/Edit Pay Type
+Add a new value SPAN in the Pay Type* dropdown. See Figure 1
+2.	Show SPAN as an option in the Type dropdown for the credit card payments.
+•	FrontDesk >> Reservation >> Payments >> ACCOUNT STATEMENT. See Figure 2
+•	POS Console >> Payments. See Figure 3
+•	Accounts Console >> Registered Corporate.
+Search registered corporate within the date range. In searched results, click Ledger under the column Action. See Figure 4
+Note: Above screens have been shown just for the example, there could be more screens where Hotelogix accepts the payment through credit card. SPAN pay type should be available on every Payment screen wherever credit card payments are acceptable e.g. CRO (Central Reservation Office).
 # Requested By
+Client Name: Aljoud Hotel, Saudi Arab
 ## References
+Description of the JIRA ticket.
