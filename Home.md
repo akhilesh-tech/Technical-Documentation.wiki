@@ -12,8 +12,8 @@ Currently, they are managing all the payments from SPAN credit card under the **
 **Client (Hotels)**
 
 ## Definitions, Acronyms and Abbreviations
-Markdown | Less | Pretty
---- | --- | ---
+S. N. | Term/Acronym/Abbreviation | Description
+1. | SPAN | Please refer http://www.sama.gov.sa/en-US/PaymentSystem/Pages/SPAN.aspx
 ## Assumptions & Dependencies
 NA
 # Suggested Solution
